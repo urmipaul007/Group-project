@@ -26,10 +26,7 @@ function App() {
         ) : (
           <>
             <Hero />
-            <div className="container" style={{ textAlign: 'center', margin: '40px auto' }}>
-              <p style={{ fontSize: '10px', color: '#999', textTransform: 'uppercase', marginBottom: '8px' }}>Advertisement</p>
-              <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=150&q=80" alt="Advertisement" style={{ maxWidth: '100%', height: 'auto', margin: '0 auto', display: 'block' }} />
-            </div>
+
             <LatestRecipes />
             <PopularRecipes />
             <LatestGuides />
