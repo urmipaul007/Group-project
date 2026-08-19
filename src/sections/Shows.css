@@ -1,0 +1,170 @@
+.shows-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.see-all-link {
+  color: var(--accent-pink);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.shows-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.shows-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.video-thumbnail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  background-color: #000;
+  overflow: hidden;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.video-card:hover .video-thumbnail img {
+  opacity: 1;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  transition: transform 0.2s;
+}
+
+.play-btn.small {
+  width: 40px;
+  height: 40px;
+}
+
+.video-card:hover .play-btn {
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+.duration {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.video-title {
+  font-size: 18px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.large-video .video-title {
+  font-size: 24px;
+}
+
+.video-link {
+  color: var(--accent-pink);
+  font-weight: 800;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.shows-sidebar {
+  border: 1px solid #eee;
+  border-top: none;
+}
+
+.best-of-header {
+  background-color: var(--shape-yellow);
+  padding: 20px;
+  text-align: center;
+  border-radius: 0 0 40% 40% / 0 0 20px 20px;
+  margin-bottom: 20px;
+}
+
+.best-of-header h3 {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tasty-logo-text {
+  font-family: 'Fredoka One', cursive, sans-serif;
+  font-size: 2rem;
+  letter-spacing: -1px;
+}
+
+.best-of-list {
+  padding: 0 20px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.best-of-item {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.best-of-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 4px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.best-of-title {
+  font-size: 14px;
+  font-weight: 800;
+  transition: color 0.2s;
+}
+
+.best-of-item:hover .best-of-title {
+  color: var(--accent-pink);
+}
+
+.active-pink {
+  color: var(--accent-pink);
+}
+
+@media (min-width: 1024px) {
+  .shows-layout {
+    grid-template-columns: 2.5fr 1fr;
+  }
+}

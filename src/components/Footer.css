@@ -1,0 +1,133 @@
+.footer {
+  background-color: var(--footer-bg);
+  color: white;
+  padding: 60px 0;
+  margin-top: 40px;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-logo {
+  font-family: 'Fredoka One', cursive, sans-serif;
+  font-size: 4rem;
+  letter-spacing: -2px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.newsletter-section h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.email-req {
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  max-width: 400px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+  font-family: inherit;
+}
+
+.recaptcha-text {
+  font-size: 10px;
+  color: #999;
+  max-width: 400px;
+  line-height: 1.4;
+  margin-bottom: 40px;
+}
+
+.social-section h3 {
+  font-size: 16px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.social-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #444;
+  color: white;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.social-icons a:hover {
+  border-color: var(--accent-pink);
+  color: var(--accent-pink);
+}
+
+.copyright {
+  font-size: 12px;
+  color: #999;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.app-badges {
+  display: flex;
+  gap: 15px;
+}
+
+.app-badge img {
+  height: 40px;
+}
+
+.footer-links ul {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: var(--accent-pink);
+  font-weight: 800;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .footer-right {
+    align-items: flex-end;
+  }
+
+  .footer-links ul {
+    align-items: flex-end;
+  }
+}

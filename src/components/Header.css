@@ -1,0 +1,160 @@
+.header {
+  background-color: var(--primary-cyan);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+  color: var(--text-dark);
+  font-family: 'Fredoka One', cursive, sans-serif;
+}
+
+.desktop-nav {
+  display: none;
+}
+
+.desktop-nav ul {
+  display: flex;
+  gap: 30px;
+}
+
+.desktop-nav a {
+  font-weight: 800;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-arrow {
+  transform: rotate(90deg);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-bar {
+  display: none;
+  background-color: white;
+  border-radius: 20px;
+  padding: 8px 16px;
+  align-items: center;
+  gap: 8px;
+  width: 250px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.search-icon {
+  color: #888;
+}
+
+.cart-btn {
+  display: flex;
+  align-items: center;
+  color: var(--text-dark);
+}
+
+.sub-nav {
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  display: none;
+}
+
+.sub-nav ul {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.sub-nav a {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0px;
+  color: #333;
+}
+
+.sub-nav a:hover {
+  color: var(--primary-cyan);
+}
+
+.mobile-menu-btn {
+  display: block;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.mobile-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.mobile-menu-nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mobile-menu-nav a {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .search-bar {
+    display: flex;
+  }
+}
+
+@media (min-width: 1024px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+  
+  .desktop-nav {
+    display: block;
+  }
+  
+  .sub-nav {
+    display: block;
+  }
+  
+  .logo {
+    font-size: 3rem;
+  }
+}

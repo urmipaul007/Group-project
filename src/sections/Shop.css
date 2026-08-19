@@ -1,0 +1,120 @@
+.shop-section {
+  background-color: #f6f6f6;
+  border-top: 1px solid #eee;
+}
+
+.shop-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.shop-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.shop-header h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.shop-all {
+  color: var(--accent-pink);
+  font-weight: 800;
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.cookbooks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.shop-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.shop-item:hover .shop-item-title {
+  color: var(--accent-pink);
+}
+
+.shop-img-wrapper {
+  width: 100%;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+}
+
+.shop-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.shop-item:hover .shop-img-wrapper img {
+  transform: scale(1.05);
+}
+
+.shop-item-title {
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.cookware-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  cursor: pointer;
+}
+
+.cookware-img-wrapper {
+  width: 250px;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  background-color: white;
+}
+
+.cookware-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.cookware-item .shop-item-title {
+  font-size: 14px;
+  font-weight: 500;
+  max-width: 150px;
+}
+
+.cookware-item:hover .shop-item-title {
+  color: var(--accent-pink);
+}
+
+@media (min-width: 1024px) {
+  .shop-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .cookware-item {
+    flex-direction: column;
+  }
+  .cookware-img-wrapper {
+    width: 100%;
+  }
+}

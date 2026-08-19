@@ -1,0 +1,206 @@
+.hero {
+  padding: 40px 20px;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.hero-main-header {
+  margin-bottom: 20px;
+}
+
+.category-label {
+  font-size: 14px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.hero-title {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #111;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.hero-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/5;
+  margin-top: 20px;
+}
+
+.hero-blob {
+  position: absolute;
+  top: -10%;
+  left: -10%;
+  width: 90%;
+  height: 90%;
+  background-color: var(--shape-yellow);
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  z-index: -1;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hero-sidebar {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.sidebar-header h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+}
+
+.sidebar-header:hover .arrow-icon {
+  transform: translateX(4px);
+  color: var(--accent-pink);
+}
+
+.arrow-icon {
+  transition: transform 0.2s, color 0.2s;
+  margin-left: 4px;
+}
+
+.reading-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reading-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.reading-card:hover .reading-title {
+  color: var(--accent-pink);
+}
+
+.reading-img-container {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.reading-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.reading-card:hover .reading-img-container img {
+  transform: scale(1.05);
+}
+
+.reading-title {
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.3;
+  transition: color 0.2s;
+}
+
+.reading-category {
+  font-size: 14px;
+  font-weight: 800;
+  color: #333;
+}
+
+.featured-reading .reading-title {
+  font-size: 1.2rem;
+}
+
+/* Weeknight Dinners Grid */
+.mt-20 {
+  margin-top: 20px;
+}
+
+.weeknight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.weeknight-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.weeknight-card img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.weeknight-title {
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.weeknight-card:hover .weeknight-title {
+  color: var(--accent-pink);
+}
+
+/* Responsive */
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+  }
+
+  .hero-title {
+    font-size: 5rem;
+  }
+  
+  .reading-list {
+    gap: 30px;
+  }
+  
+  .reading-card {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .featured-reading {
+    flex-direction: column;
+    margin-bottom: 10px;
+  }
+  
+  .reading-img-container {
+    width: 120px;
+    height: 120px;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+  }
+  
+  .featured-reading .reading-img-container {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+  }
+}
