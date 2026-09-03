@@ -31,7 +31,7 @@ const Header = ({ searchQuery, setSearchQuery }) => {
           {/* Desktop Navigation */}
           <nav className="desktop-nav">
             <ul>
-              <li><a href="#recipes">Recipes <ChevronRight className="nav-arrow" size={14} /></a></li>
+              <li><a href="#browse">Recipes <ChevronRight className="nav-arrow" size={14} /></a></li>
               <li><a href="#tips">Tips & Tricks <ChevronRight className="nav-arrow" size={14} /></a></li>
               <li><a href="#products">Products <ChevronRight className="nav-arrow" size={14} /></a></li>
               <li><a href="#newsletters">Newsletters <ChevronRight className="nav-arrow" size={14} /></a></li>
@@ -59,12 +59,12 @@ const Header = ({ searchQuery, setSearchQuery }) => {
         <div className="sub-nav">
           <div className="container">
             <ul>
-              <li><a href="#">Weeknight Dinners</a></li>
-              <li><a href="#">Work Lunches</a></li>
-              <li><a href="#">5 Ingredient Meals</a></li>
-              <li><a href="#">Breakfasts to Delight</a></li>
-              <li><a href="#">Latest Recipes</a></li>
-              <li><a href="#">Family Dinners</a></li>
+              <li><a href="#browse">Weeknight Dinners</a></li>
+              <li><a href="#browse">Work Lunches</a></li>
+              <li><a href="#browse">5 Ingredient Meals</a></li>
+              <li><a href="#browse">Breakfasts to Delight</a></li>
+              <li><a href="#browse">Latest Recipes</a></li>
+              <li><a href="#browse">Family Dinners</a></li>
             </ul>
           </div>
         </div>
@@ -81,7 +81,7 @@ const Header = ({ searchQuery, setSearchQuery }) => {
           </div>
           <nav className="mobile-menu-nav">
             <ul>
-              <li><a href="#recipes" onClick={() => setIsMobileMenuOpen(false)}>Recipes</a></li>
+              <li><a href="#browse" onClick={() => setIsMobileMenuOpen(false)}>Recipes</a></li>
               <li><a href="#tips" onClick={() => setIsMobileMenuOpen(false)}>Tips & Tricks</a></li>
               <li><a href="#products" onClick={() => setIsMobileMenuOpen(false)}>Products</a></li>
               <li><a href="#newsletters" onClick={() => setIsMobileMenuOpen(false)}>Newsletters</a></li>

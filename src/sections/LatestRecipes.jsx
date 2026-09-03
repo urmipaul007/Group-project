@@ -7,7 +7,7 @@ const LatestRecipes = ({ filter = '' }) => {
   let displayedRecipes = filter 
     ? allRecipes.filter(r => r.title.toLowerCase().includes(filter.toLowerCase()))
     : recipes;
-
+  
   if (filter && displayedRecipes.length === 0) {
     return (
       <div className="empty-state">
